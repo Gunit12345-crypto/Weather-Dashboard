@@ -1,0 +1,78 @@
+# 🌤 Weather Dashboard
+
+A responsive Weather Dashboard web application built using **HTML, CSS, and JavaScript**. This project includes a login system using local JSON authentication and displays real-time weather information using the WeatherAPI.
+
+##  Features
+
+- User Login Authentication
+- Credentials fetched from `users.json`
+- Real-time weather search
+- Current weather details
+- 3-Day Weather Forecast
+- Weather icons
+- Responsive UI
+- Error handling for invalid login and city search
+
+##  Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Fetch API
+- JSON
+- WeatherAPI
+- Git & GitHub
+
+##  Project Structure
+
+```
+WeatherDashboard/
+│── index.html
+│── style.css
+│── script.js
+│── dashboard.html
+│── dashboard.css
+│── dashboard.js
+│── users.json
+│── README.md
+│── .gitignore
+```
+
+## Default Login Credentials
+
+| Username | Password |
+|----------|----------|
+| admin | password123 |
+| student | jsbasic2026 |
+
+##  API Used
+
+**WeatherAPI**
+
+Displays:
+- Current Temperature
+- Weather Condition
+- Humidity
+- Wind Speed
+- Pressure
+- 3-Day Forecast
+
+## ▶️ How to Run
+
+1. Clone the repository.
+2. Open the project in VS Code.
+3. Run `index.html` using **Live Server**.
+4. Login with the provided credentials.
+5. Search for any city to view its weather.
+
+## 📚 Concepts Used
+
+- DOM Manipulation
+- Event Listeners
+- Fetch API
+- Async/Await
+- JSON Handling
+- Local Storage
+- Responsive Design
+
+
