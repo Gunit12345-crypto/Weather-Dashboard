@@ -2,11 +2,15 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Weather Dashboard</title>
 
     <link rel="stylesheet" href="dashboard.css">
+
 </head>
 
 <body>
@@ -33,36 +37,65 @@
 
     <main>
 
+        <!-- Error Message -->
+
+        <p id="weather-error"></p>
+
         <!-- Current Weather Card -->
 
         <section class="weather-card">
 
-            <h2 id="city-name">City Name</h2>
+            <!-- Loading Message -->
+
+            <p id="loading-message"></p>
+
+            <h2 id="city-name">
+                City Name
+            </h2>
 
             <img
                 id="weather-icon"
                 src=""
                 alt="Weather Icon">
 
-            <h1 id="temperature">--°C</h1>
+            <h1 id="temperature">
+                --°C
+            </h1>
 
-            <p id="condition">Weather Condition</p>
+            <p id="condition">
+                Weather Condition
+            </p>
 
             <div class="weather-info">
 
                 <div class="info-box">
+
                     <h3>Humidity</h3>
-                    <p id="humidity">--%</p>
+
+                    <p id="humidity">
+                        --%
+                    </p>
+
                 </div>
 
                 <div class="info-box">
-                    <h3>Wind</h3>
-                    <p id="wind">-- km/h</p>
+
+                    <h3>Wind Speed</h3>
+
+                    <p id="wind">
+                        -- km/h
+                    </p>
+
                 </div>
 
                 <div class="info-box">
+
                     <h3>Pressure</h3>
-                    <p id="pressure">----</p>
+
+                    <p id="pressure">
+                        ---- hPa
+                    </p>
+
                 </div>
 
             </div>
@@ -70,12 +103,13 @@
         </section>
 
 
-
         <!-- Forecast Section -->
 
         <section class="forecast">
 
-            <h2>3-Day Forecast</h2>
+            <h2>
+                3-Day Forecast
+            </h2>
 
             <div id="forecast-container">
 
