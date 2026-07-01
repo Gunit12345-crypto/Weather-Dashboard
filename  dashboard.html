@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>🌤 Weather Dashboard</h1>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="city-input"
+                placeholder="Enter City Name">
+
+            <button id="search-btn">
+                Search
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Current Weather Card -->
+
+        <section class="weather-card">
+
+            <h2 id="city-name">City Name</h2>
+
+            <img
+                id="weather-icon"
+                src=""
+                alt="Weather Icon">
+
+            <h1 id="temperature">--°C</h1>
+
+            <p id="condition">Weather Condition</p>
+
+            <div class="weather-info">
+
+                <div class="info-box">
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Wind</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Pressure</h3>
+                    <p id="pressure">----</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Forecast Section -->
+
+        <section class="forecast">
+
+            <h2>3-Day Forecast</h2>
+
+            <div id="forecast-container">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>
